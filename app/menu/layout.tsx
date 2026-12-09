@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "התפריט",
+  title: "המנות של היום",
   description: "התפריט של הסביח של פוקוס: סביחים, תוספות ושתייה, עם המחירים של היום.",
 };
 
